@@ -1,1 +1,0 @@
-# aip-c01-study-prep
